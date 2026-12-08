@@ -789,7 +789,7 @@
 			//状态文字
 			stage.createItem({
 				x:690,
-				y:285,
+				y:320,
 				frames:25,
 				draw:function(context){
 					if(stage.status==2&&this.times%2){
